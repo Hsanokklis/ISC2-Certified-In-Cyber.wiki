@@ -19,7 +19,7 @@
 > 
 > [Link to exam information](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 
-## Course Introduction and Pre-assessment 
+## [[Course Introduction and Pre-assessment]]
 
 ## Domain 1: Security Principles
 
