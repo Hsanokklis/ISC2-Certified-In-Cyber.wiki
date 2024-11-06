@@ -9,14 +9,13 @@
 > * Security Operations
 > 
 > [The Link to the course can be found here](https://www.isc2.org/certifications/cc)
+> [Link to exam information] (https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 
 ## Course Introduction and Pre-assessment 
 
 ## Domain 1: Security Principles
 
-<details open>
-<summary><h3>1.1 Understand the security concepts of information assurance </h3></summary>
-<br>
+### 1.1 Understand the security concepts of information assurance
 
 * Confidentiality 
 * Integrity 
@@ -25,25 +24,24 @@
 * Non-repudiation 
 * Privacy
 
-</details>
-
-
-<details open>
-<summary><h3>1.2 Understand the risk management process</h3></summary>
-<br>
+### 1.2 Understand the risk management process
 
 * Risk management (risk priorities, risk tolerance) 
 * Risk identification, assessment and treatment 
 
-</details>
-
-
-<details open>
-<summary><h3>1.3 Understand Security Controls </h3></summary>
-<br>
+### 1.3 Understand Security Controls
 
 * Technical Controls 
 * Administrative Controls 
 * Physical controls
 
-</details>
+### 1.4 Understand ISC2 Code of Ethics 
+
+* Professional Code of conduct 
+
+### 1.5 Understand governance processes 
+* Policies 
+* Procedures 
+* Standards 
+* Regulations and laws
+
