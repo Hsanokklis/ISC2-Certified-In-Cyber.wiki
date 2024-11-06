@@ -7,6 +7,13 @@
 > * Access Controls Concepts
 > * Network Security
 > * Security Operations
+> ### Learning: 
+> * Summarize the foundational concepts of information security principles.
+> * Differentiate among the purpose, importance, and key components of business continuity, disaster recovery, and incident response.
+> * Differentiate between physical and logical access controls.
+> * Summarize computer networking fundamentals to assess network vulnerabilities.
+> * Implement effective preventative mechanisms and enhance the overall security posture of an organization's network infrastructure.
+> * Interpret aspects of security operations, including data security concepts and policies, system hardening and security awareness training, to safeguard an organization against and respond to security threats.
 > 
 > [The Link to the course can be found here](https://www.isc2.org/certifications/cc)
 > 
