@@ -9,7 +9,8 @@
 > * Security Operations
 > 
 > [The Link to the course can be found here](https://www.isc2.org/certifications/cc)
-> [Link to exam information] (https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+> 
+> [Link to exam information](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 
 ## Course Introduction and Pre-assessment 
 
