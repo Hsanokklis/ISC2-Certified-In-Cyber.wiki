@@ -14,10 +14,36 @@
 
 ## Domain 1: Security Principles
 
-### 1.1 Understand the security concepts of information assurance 
+<details open>
+<summary><h3>1.1 Understand the security concepts of information assurance </h3></summary>
+<br>
+
 * Confidentiality 
 * Integrity 
 * Availability
 * Authentication (methods, MFA) 
 * Non-repudiation 
 * Privacy
+
+</details>
+
+
+<details open>
+<summary><h3>1.2 Understand the risk management process</h3></summary>
+<br>
+
+* Risk management (risk priorities, risk tolerance) 
+* Risk identification, assessment and treatment 
+
+</details>
+
+
+<details open>
+<summary><h3>1.3 Understand Security Controls </h3></summary>
+<br>
+
+* Technical Controls 
+* Administrative Controls 
+* Physical controls
+
+</details>
