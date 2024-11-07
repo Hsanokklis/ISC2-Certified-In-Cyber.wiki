@@ -43,8 +43,8 @@
 
 ### 1.2 Understand the risk management process
 
-* Risk management (risk priorities, risk tolerance) 
-* Risk identification, assessment and treatment 
+* [[Risk management (risk priorities, risk tolerance)]] 
+* [[Risk identification, assessment and treatment]] 
 
 ### 1.3 Understand Security Controls
 
