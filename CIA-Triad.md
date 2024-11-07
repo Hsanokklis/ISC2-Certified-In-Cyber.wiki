@@ -1,12 +1,19 @@
-### Confidentiality 
-Means permitting authorized access to information while at the same time protecting it from improper disclosure 
+# Confidentiality 
+**Means permitting authorized access to information while at the same time protecting it from improper disclosure**
 
-### Integrity 
-is the property of information whereby it is recorded, used, and maintained in a way that ensures its completeness, accuracy, internal consistency, and usefulness for a stated purpose.
+### Examples
 
-### Availability
+### More Information
 
-Availability means that systems and data are accessible at the time users need them. 
+* "secrecy" is most related to this part of the triad as you are trying t 
+
+#  Integrity 
+**is the property of information whereby it is recorded, used, and maintained in a way that ensures its completeness, accuracy, internal consistency, and usefulness for a stated purpose.**
+
+
+# Availability
+
+**Availability means that systems and data are accessible at the time users need them.**
 
 
 
