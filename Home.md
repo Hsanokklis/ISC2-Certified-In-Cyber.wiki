@@ -36,6 +36,7 @@
 
 ### 1.1 Understand the security concepts of information assurance
 
+* [[CIA Triad]]
 * [[Confidentiality]] 
 * [[Integrity]] 
 * [[Availability]]
