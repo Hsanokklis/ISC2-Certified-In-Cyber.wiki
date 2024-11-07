@@ -7,7 +7,7 @@
 > * Access Controls Concepts
 > * Network Security
 > * Security Operations
-> ### Learning: 
+> ### Learning Objectives: 
 > * Summarize the foundational concepts of information security principles.
 > * Differentiate among the purpose, importance, and key components of business continuity, disaster recovery, and incident response.
 > * Differentiate between physical and logical access controls.
@@ -23,14 +23,25 @@
 
 ## Domain 1: Security Principles
 
+> ### Learning Objectives: 
+> * Discuss the foundational concepts of cybersecurity principles.
+> * Recognize foundational security concepts of information assurance.
+> * Define risk management terminology and summarize the process.
+> * Relate risk management to personal or professional practices.
+> * Classify types of security controls.
+> * Distinguish between policies, procedures, standards, regulations and laws.
+> * Demonstrate the relationship among governance elements.
+> * Analyze appropriate outcomes according to the canons of the ISC2 Code of Ethics when given examples.
+> * Practice the terminology and review security principles.
+
 ### 1.1 Understand the security concepts of information assurance
 
-* Confidentiality 
-* Integrity 
-* Availability
-* Authentication (methods, MFA) 
-* Non-repudiation 
-* Privacy
+* [[Confidentiality]] 
+* [[Integrity]] 
+* [[Availability]]
+* [[Authentication (methods, MFA)]] 
+* [[Non-repudiation]] 
+* [[Privacy]]
 
 ### 1.2 Understand the risk management process
 
