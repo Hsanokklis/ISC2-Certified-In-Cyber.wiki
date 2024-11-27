@@ -62,3 +62,7 @@
 * Standards 
 * Regulations and laws
 
+### Vocab 
+
+* Attack vector: The technique and approach used by a threat actor. 
+
