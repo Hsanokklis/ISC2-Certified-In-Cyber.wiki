@@ -1,0 +1,1 @@
+Procedures are the detailed steps to complete a task that support departmental or organizational policie
