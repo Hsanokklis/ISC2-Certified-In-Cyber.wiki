@@ -57,6 +57,9 @@
 * [[Professional Code of conduct]] 
 
 ### 1.5 Understand governance processes 
+
+![image](https://github.com/user-attachments/assets/cba34de1-5930-4e3d-b043-b29c4dd3847d)
+
 * [[Policies]]
 * [[Procedures]] 
 * [[Standards]] 
