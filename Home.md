@@ -48,19 +48,19 @@
 
 ### 1.3 Understand Security Controls
 
-* Technical Controls 
-* Administrative Controls 
-* Physical controls
+* [[Technical Controls]] 
+* [[Administrative Controls]] 
+* [[Physical controls]]
 
 ### 1.4 Understand ISC2 Code of Ethics 
 
-* Professional Code of conduct 
+* [[Professional Code of conduct]] 
 
 ### 1.5 Understand governance processes 
-* Policies 
-* Procedures 
-* Standards 
-* Regulations and laws
+* [[Policies]]
+* [[Procedures]] 
+* [[Standards]] 
+* [[Regulations and laws]]
 
 ### Vocab 
 
