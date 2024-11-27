@@ -2,6 +2,8 @@
 
 ### Privacy Protections 
 
-* GDPR
+* GDPR (EU)
+* HIPPA (medical) 
+
 
 _[back](https://github.com/Hsanokklis/ISC2-Certified-In-Cyber/wiki)_
