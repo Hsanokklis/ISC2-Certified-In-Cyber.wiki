@@ -1,0 +1,1 @@
+Standards are often used by governance teams to provide a framework to introduce policies and procedures in support of regulations
