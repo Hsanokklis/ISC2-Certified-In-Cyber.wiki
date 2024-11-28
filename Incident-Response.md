@@ -65,6 +65,7 @@ A typical incident response team is a cross-functional group of individuals who 
 
 
 
+![image](https://github.com/user-attachments/assets/3c00efbb-6452-460b-ab82-0aa8159adab1)
 
 
 
