@@ -53,6 +53,18 @@
 * Containment, Eradication, and Recovery
 * Post-incident Activity
 
+## Incident Response team 
+
+A typical incident response team is a cross-functional group of individuals who represent the managerial, technical, and functional areas of responsibility most directly impacted by a security incident. Potential team members include the following:
+
+* Representatives of Senior management 
+* Information security professionals 
+* Legal representatives 
+* Public affairs/communications representatives 
+* Engineering representatives (system and network)
+
+
+
 
 
 
