@@ -47,6 +47,7 @@
 * [[Risk identification, assessment and treatment]] 
 * [[Incident Response]]
 * [[Business Continuity Plan]] 
+* [[Disaster Recovery]]
 
 ### 1.3 Understand Security Controls
 
