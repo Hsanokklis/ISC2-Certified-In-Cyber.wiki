@@ -71,5 +71,6 @@
 *  **The Incident Response plan** responds to unexpected changes in operating conditions to keep the business operating.
 * **The Business Continuity plan** enables the business to continue operating throughout the crisis.
 * If both the Incident Response and Business Continuity plans fail, the **Disaster Recovery plan** is activated to help the business return to normal operations as quickly as possible.    
+* **Breach**: The loss of control, compromise, unauthorized disclosure, unauthorized acquisition, or any similar occurrence where: a person other than an authorized user accesses or potentially accesses personally identifiable information; or an authorized user accesses personally identifiable information for other than an authorized purpose.
 
 
