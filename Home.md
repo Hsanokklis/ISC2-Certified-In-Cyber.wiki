@@ -46,6 +46,7 @@
 * [[Risk management (risk priorities, risk tolerance)]] 
 * [[Risk identification, assessment and treatment]] 
 * [[Incident Response]]
+* [[Business Continuity Plan]] 
 
 ### 1.3 Understand Security Controls
 
