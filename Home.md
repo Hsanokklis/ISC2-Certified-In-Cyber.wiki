@@ -75,4 +75,10 @@
 * **Event**: Any observable occurrence in a network or system
 * **Exploit**: A particular attack. It is named this way because these attacks exploit system vulnerabilities
 * **Incident**: An event that actually or potentially jeopardizes the confidentiality, integrity, or availability of an information system or the information the system processes, stores, or transmits
+* **Intrusion**: A security event, or combination of events, that constitutes a deliberate security incident in which an intruder gains, or attempts to gain, access to a system or system resource without authorizatio
+* **Threat**: Any circumstance or event with the potential to adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, or the nation through an information system via unauthorized access, destruction, disclosure, modification of 
+Information and/or denial of service
+* **Vulnerability**: Weakness in an information system, system security procedures, internal controls, or implementation that could be exploited by a threat source
+* **Zero Day:** A previously unknown system vulnerability with the potential of exploitation without risk of detection or prevention because it does not, in general, fit recognized patterns, signatures, or methods
+
 
