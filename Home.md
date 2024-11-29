@@ -64,7 +64,7 @@
 
 * [[Basic Networking Terms]]
 * [[Types of Networks]]
-[[Network Security Tools]]
+* [[Network Security Tools]]
 
 ### 1.5 Understand governance processes 
 
