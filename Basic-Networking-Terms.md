@@ -87,6 +87,13 @@ Hosts associate that address with a unique logical address.
 
 ### Wireless networking is a popular method of connecting corporate and home systems because of the ease of deployment and relatively low cost
 
+## Network Segmentation 
+
+With a DMZ, host systems that are accessible through the firewall are physically separated from the internal network by means of secured switches or by using an additional firewall to control traffic between the web server and the internal network. Application DMZs (or semi-trusted networks) are frequently used today to limit access to application servers to those networks or systems that have a legitimate need to connect.
+
+![image](https://github.com/user-attachments/assets/0f12f20c-0144-45f5-a47c-3ff9b31a770c)
+
+
 ## Microsegmentation 
 
 Modern cyber attacks take advantage of traditional security models to move easily between systems within a data center. Microsegmentation aids in protecting against these threat. 
