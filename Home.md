@@ -63,6 +63,7 @@
 ### 1.4 Network Security
 
 * [[Basic Networking Terms]]
+* [[Types of Networks]]
 
 ### 1.5 Understand governance processes 
 
