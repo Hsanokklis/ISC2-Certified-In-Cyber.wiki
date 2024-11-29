@@ -13,3 +13,6 @@ Monitoring these role-based permissions is important because if one person’s p
 
 ### Privileged access management provides the first and perhaps most familiar use case. Consider a human user identity that is granted various create, read, update, and delete privileges on a database. 
 
+![image](https://github.com/user-attachments/assets/74ef1ea4-00bd-4c9a-b1cd-66743a799819)
+
+
