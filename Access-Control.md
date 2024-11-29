@@ -1,5 +1,8 @@
-## Role-Based Access Control 
+# Access control involves limiting what objects can be available to what subjects according to what rule
 
-* Allow access based on the role 
-   * works well in a high-staff turnover and similar access requirements environment. 
+## Role-Based Access Control (RBAC) 
+
+### Role-based access control provides each worker privileges based on what role they have in the organization 
+
+Only Human Resources has access to personnel files, for example; only Finance has access to bank accounts; each manager has access to their own direct reports and their own department. Very high-level system administrators may have access to everything; new employees would have very limited access, the minimum required to do their job
 
