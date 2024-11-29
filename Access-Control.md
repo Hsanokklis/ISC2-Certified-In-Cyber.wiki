@@ -16,6 +16,22 @@ Monitoring these role-based permissions is important because if one person’s p
 * For example, at certain government agencies, personnel must have a certain type of security clearance to get access to certain areas. 
 * In general, this level of access is set by government policy and not by an individual giving permission based on their own judgment.
 
+A **mandatory access control (MAC)** policy is one that is uniformly enforced across all subjects and objects within the boundary of an information system. 
+
+In simplest terms, this means that only properly designated security administrators, as trusted subjects, can modify any of the security rules that are established for subjects and objects within the system. 
+
+This also means that for all subjects defined by the organization (that is, known to its integrated identity management and access control system), the organization assigns a subset of total privileges for a subset of objects, such that the subject is constrained from doing any of the following: 
+
+* Passing the information to unauthorized subjects or objects
+* Granting its privileges to other subjects
+* Changing one or more security attributes on subjects, objects, the information system or system components
+* Choosing the security attributes to be associated with newly created or modified objects
+* Changing the rules governing access control
+
+![image](https://github.com/user-attachments/assets/ec9c6d27-c784-467f-ae11-f1c40e0e3912)
+
+
+
 ## Privileged Access Management 
 
 ### Privileged access management provides the first and perhaps most familiar use case. Consider a human user identity that is granted various create, read, update, and delete privileges on a database. 
