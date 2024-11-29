@@ -30,6 +30,19 @@ This also means that for all subjects defined by the organization (that is, know
 
 ![image](https://github.com/user-attachments/assets/ec9c6d27-c784-467f-ae11-f1c40e0e3912)
 
+## Discretionary Access Control (DAC) 
+
+### Discretionary access control (DAC) is a specific type of access control policy that is enforced over all subjects and objects in an information system
+
+* Discretionary access control systems allow users to establish or change these permissions on files they create or otherwise have ownership of.
+* DACs are not very scalable; they rely on the access control decisions made by each individual object owner, and it can be difficult to find the source of access control issues when problems occur.
+* Most information systems are DAC systems. In a DAC system, a user who has access to a file is able to share that file with or pass it to someone else. 
+  * It is at the discretion of the asset owner whether to grant or revoke access for a user. 
+  * For access to computer files, this can be shared file or password protection. 
+
+
+
+![image](https://github.com/user-attachments/assets/829a1e1b-671c-4e9b-a5ab-02ec64794bfb)
 
 
 ## Privileged Access Management 
