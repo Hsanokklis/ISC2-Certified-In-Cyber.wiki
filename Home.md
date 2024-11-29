@@ -60,9 +60,9 @@
 * [[Monitoring]]
 * [[Least Privilege]] 
 
-### 1.4 Understand ISC2 Code of Ethics 
+### 1.4 Network Security
 
-* [[Professional Code of conduct]] 
+* [[Basic Networking Terms] 
 
 ### 1.5 Understand governance processes 
 
