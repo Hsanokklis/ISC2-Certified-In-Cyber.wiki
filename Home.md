@@ -53,7 +53,7 @@
 
 * [[Security Controls/Access Control]]
 * [[Defense in Depth]]
-* [[Technical Controls]] 
+* [[Logical/Technical Controls]] 
 * [[Administrative Controls]] 
 * [[Physical controls]]
 
