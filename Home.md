@@ -57,6 +57,7 @@
 * [[Logical/Technical Controls]] 
 * [[Administrative Controls]] 
 * [[Physical controls]]
+* [[Monitoring]]
 
 ### 1.4 Understand ISC2 Code of Ethics 
 
