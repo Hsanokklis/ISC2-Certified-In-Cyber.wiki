@@ -52,5 +52,16 @@ When employees leave the company, depending on company policy and procedures, th
 
 ![image](https://github.com/user-attachments/assets/f7477e24-b571-4603-9a5c-f9abc054ce23)
 
+## Privileged Accounts 
+
+### Privileged accounts are those with permissions beyond those of normal users, such as managers and administrators. 
+
+###  Broadly speaking, these accounts have elevated privileges and are used by many different classes of users, including: 
+
+* **System administrators:** 
+   * Have the principal responsibilities for operating systems, applications deployment, and performance management. 
+
+
+
 
 
