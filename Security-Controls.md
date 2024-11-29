@@ -1,6 +1,6 @@
 ## What is a Security Control? 
 
-## A control is a safeguard or countermeasure designed to preserve Confidentiality, Integrity and Availability of data. 
+### A control is a safeguard or countermeasure designed to preserve Confidentiality, Integrity and Availability of data. 
 
 ## Controls Overview
 
