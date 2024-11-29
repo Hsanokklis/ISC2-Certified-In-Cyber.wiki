@@ -58,6 +58,7 @@
 * [[Administrative Controls]] 
 * [[Physical controls]]
 * [[Monitoring]]
+* [[Least Privilege]] 
 
 ### 1.4 Understand ISC2 Code of Ethics 
 
