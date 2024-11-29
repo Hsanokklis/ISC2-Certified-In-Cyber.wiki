@@ -83,6 +83,10 @@ Hosts associate that address with a unique logical address.
 * This logical IP address represents the network interface within the network and can be useful to maintain communications when a physical device is swapped with new hardware. 
 * Examples are 192.168.1.1 and 2001:db8::ffff:0:1
 
+## Wi-fi 
+
+### Wireless networking is a popular method of connecting corporate and home systems because of the ease of deployment and relatively low cost
+
 
 
 
