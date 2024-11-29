@@ -62,3 +62,8 @@ One example of a rule is a firewall access control list. By default, firewalls d
 
 ### Risk reduction depends on the effectiveness of the control. It must apply to the current situation and adapt to a changing environment.
 
+## Role-Based Access Control 
+
+* Allow access based on the role 
+   * works well in a high-staff turnover and similar access requirements environment. 
+
