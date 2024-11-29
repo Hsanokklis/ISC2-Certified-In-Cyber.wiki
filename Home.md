@@ -51,7 +51,8 @@
 
 ### 1.3 Understand Security Controls
 
-* [[Security Controls/Access Control]]
+* [[Security Controls]]
+* [[Access Control]]
 * [[Defense in Depth]]
 * [[Logical/Technical Controls]] 
 * [[Administrative Controls]] 
