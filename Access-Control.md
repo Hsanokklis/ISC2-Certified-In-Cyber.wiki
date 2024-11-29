@@ -30,5 +30,27 @@ checks the ID number, compares that to a security matrix within the system, and 
 * If the ID is not authorized to unlock the door, it will remain locked. 
    * In another example, a user attempts to delete a file. 
    * The file system checks the permissions to see if the user is authorized to delete the file. 
-   * If the user is authorized, the file is deleted. If the user is not authorized, an error message is displayed, and the file is left untouch
+   * If the user is authorized, the file is deleted. If the user is not authorized, an error message is displayed, and the file is left untouchable
+
+## How users are provisioned 
+
+### Situations that call for provisioning new user accounts or changing privileges include: 
+
+### A New Employee 
+
+When a new employee is hired, the hiring manager sends a request to the security administrator to create a new user ID. This request authorizes creation of the new ID and provides instructions on appropriate access levels. Additional authorization may be required by company policy for elevated permissions. 
+
+### Change of Position 
+
+When an employee has been promoted, their permissions and access rights might
+change as defined by the new role, which will dictate any added privileges and
+updates to access. At the same time, any access that is no longer needed in the new job will be removed. 
+
+### Separation of Employment 
+
+When employees leave the company, depending on company policy and procedures, their accounts must be disabled after the termination date and time. It is recommended that accounts be disabled for a period before they are deleted to preserve the integrity of any audit trails or files that may be owned by the user. Since the account will no longer be used, it should be removed from any security roles or additional access profiles. This protects the company, as the separated employee is unable to access company data after separation; it also protects them because their account cannot be used by others to access data
+
+![image](https://github.com/user-attachments/assets/f7477e24-b571-4603-9a5c-f9abc054ce23)
+
+
 
