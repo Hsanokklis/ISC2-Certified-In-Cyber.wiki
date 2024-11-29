@@ -59,9 +59,21 @@ When employees leave the company, depending on company policy and procedures, th
 ###  Broadly speaking, these accounts have elevated privileges and are used by many different classes of users, including: 
 
 * **System administrators:** 
-   * Have the principal responsibilities for operating systems, applications deployment, and performance management. 
+   * Have the principal responsibilities for operating systems, application deployment, and performance management. 
 
+* **Help desk or IT support Staff** 
+    * Often need to view or manipulate enpoints, servers, and application platforms by using privileged or restricted operations. 
 
+* **Security Analysts** 
+   * Who may require rapid access to the entire IT infrastructure, systems, endpoints, and data environment or the organization. 
 
+* Other classes of privileged user accounts may be created on a per-client or per- project basis, to allow a member of that project or client service team to have greater control over data and applications.
+* These few examples indicate that organizations often need to delegate the capability to manage and protect information assets to various managers, supervisors, leadership, or support staff with differing levels of authority and responsibility. 
+* This delegation, of course, should be contingent upon trustworthiness, since misuse or abuse of these privileges could lead to harm for the organization and its stakeholders.
 
+### Typical measures used for moderating the potential for elevated risks from misues or abuse of privileged accounts include the following: 
 
+* More extensive and detailed logging than regular user accounts 
+* More stringent access control than regular user accounts 
+* deeper trust verification than regular user accounts. 
+* More auditing than regular user accounts. 
