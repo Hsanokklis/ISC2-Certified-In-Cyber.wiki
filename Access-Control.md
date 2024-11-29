@@ -9,6 +9,13 @@ Only Human Resources has access to personnel files, for example; only Finance ha
 
 Monitoring these role-based permissions is important because if one person’s permissions are expanded for a specific reason—say, a junior worker’s permissions might be expanded so they can temporarily act as the department manager—but their permissions aren’t changed back when the new manager is hired, then the next person to come in at that junior level might inherit those permissions when it is not appropriate for them to have them. This is called **privilege creep or permission creep.** 
 
+## Mandatory Access Control (MAC) 
+
+### Mandatory access control is determined by the owner of the assets on an across-the-board basis, with little individual decision-making about who gets access. 
+
+* For example, at certain government agencies, personnel must have a certain type of security clearance to get access to certain areas. 
+* In general, this level of access is set by government policy and not by an individual giving permission based on their own judgment.
+
 ## Privileged Access Management 
 
 ### Privileged access management provides the first and perhaps most familiar use case. Consider a human user identity that is granted various create, read, update, and delete privileges on a database. 
