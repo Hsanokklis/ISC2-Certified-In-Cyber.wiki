@@ -51,3 +51,9 @@ One example of a rule is a firewall access control list. By default, firewalls d
 * Define how much access is allowed.
 * Deny access to an object.
 * Apply time-based access
+
+## Controls and Risks 
+
+### A control serves to reduce the risk according to where it falls within the risk tolerance of the individual or organization.
+
+![image](https://github.com/user-attachments/assets/be060c70-8931-4607-9bc5-bfd82e567356)
